@@ -2,13 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=https://order.life/evolution/">
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://order.life/evolution/">
 <title>Redirecting…</title>
-<script>window.location.replace("https://order.life/evolution/");</script>
+<script>
+(function () {
+  var base = "https://order.life/evolution";
+  var dest = base + window.location.pathname + window.location.search + window.location.hash;
+  window.location.replace(dest);
+})();
+</script>
 </head>
 <body>
-<p>Redirecting to <a href="https://order.life/evolution/">https://order.life/evolution/</a>…</p>
+<p>Redirecting… If you are not redirected automatically,
+<a id="go" href="https://order.life/evolution/">click here</a>.</p>
+<script>
+document.getElementById("go").href =
+  "https://order.life/evolution" + window.location.pathname + window.location.search + window.location.hash;
+</script>
 </body>
 </html>
